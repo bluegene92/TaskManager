@@ -1,0 +1,11 @@
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\bin\Debug\net9.0\TaskManager.Core.deps.json
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\bin\Debug\net9.0\TaskManager.Core.dll
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\bin\Debug\net9.0\TaskManager.Core.pdb
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\TaskManager.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\TaskManager.Core.AssemblyInfoInputs.cache
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\TaskManager.Core.AssemblyInfo.cs
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\TaskManager.Core.csproj.CoreCompileInputs.cache
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\TaskManager.Core.dll
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\refint\TaskManager.Core.dll
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\TaskManager.Core.pdb
+C:\Users\dtran\Desktop\LearningDemo\src\TaskManager.Core\obj\Debug\net9.0\ref\TaskManager.Core.dll
